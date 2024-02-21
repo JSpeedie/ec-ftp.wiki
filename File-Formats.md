@@ -2,8 +2,8 @@
 
 # Table of Contents
 
-* [Encryption](#encryption)
-* [Compression](#compression)
+* [Encryption](#encryption-enc-file)
+* [Compression](#compression-comp-file)
 
 
 ## Encryption (.enc file)
