@@ -8,7 +8,7 @@
 
 ## Overall
 
-When an `ftpclient` and `ftpserver` connect and a RETR or STOR command is
+When an `ecftpclient` and `ecftpserver` connect and a RETR or STOR command is
 issued, the big-picture process flow looks like this:
 
 1. The client issues a RETR command to the server to retrieve a file (or 
@@ -32,7 +32,7 @@ issued, the big-picture process flow looks like this:
 
 ## Compression
 
-When an `ftpclient` or `ftpserver` compress a file the process looks like so:
+When an `ecftpclient` or `ecftpserver` compress a file the process looks like so:
 
 1. The size of the file to be compressed (i.e., the input file) is checked. The
    size is then used to determine how many batches (i.e., how many
